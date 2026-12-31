@@ -97,4 +97,4 @@ async function lnRefresh(){
   if(id&&LN_SAFE.includes(id)){go(id);toast('Data refreshed')}
   else toast('Data refreshed. Open the page again to see it.')
  }finally{LN_REF.force=false}}
-(function(){const lo=$('#lo');if(lo&&!$('#rf'))lo.insertAdjacentHTML('beforebegin','<button class="btn sm" id="rf" aria-label="Reload the latest data" title="Reload the latest data" onclick="lnRefresh()">&#8635;</button>')})();
+(function(){const lo=$('#lo');if(lo&&!$('#lnrf'))lo.insertAdjacentHTML('beforebegin','<button class="btn sm" id="lnrf" aria-label="Reload the latest data" title="Reload the latest data" onclick="lnRefresh()">&#8635;</button>')})();
